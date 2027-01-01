@@ -1,0 +1,24 @@
+# Base configuration shared across all environments.
+# Non-secret defaults only; secrets belong in `.env` or environment variables.
+
+app_name: enterprise-invoice-intelligence
+app_env: base
+log_level: INFO
+max_concurrent_workers: 1
+
+default_organization_code: demo-org-in
+default_jurisdiction_profile: IN-GST-v1
+default_currency: INR
+
+storage_root: ./storage
+data_cache_dir: ./data/processed
+max_upload_size_mb: 20
+
+doc_processor_backend: pypdfium2_baseline
+doc_max_pages: 25
+doc_render_dpi: 150
+
+extraction_provider: rule_baseline
+rag_enabled: false
+mock_erp_enabled: true
+mock_erp_failure_rate: 0.0

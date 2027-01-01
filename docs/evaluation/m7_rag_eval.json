@@ -1,0 +1,11 @@
+{
+  "retriever": "bm25+local-hashing-256+rrf",
+  "num_eval_queries": 4,
+  "recall_at_3": 1.0,
+  "mrr": 1.0,
+  "superseded_version_leaks": 0,
+  "wrong_supplier_leaks": 0,
+  "cross_tenant_leaks": 0,
+  "abstention_correct": true,
+  "prompt_injection_flagged": true
+}

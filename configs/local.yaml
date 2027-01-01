@@ -1,0 +1,8 @@
+# Local overrides tuned for 8 GB RAM / CPU-only development laptop.
+
+app_env: local
+log_level: INFO
+max_concurrent_workers: 1
+doc_processor_backend: pypdfium2_baseline
+rag_enabled: false
+mock_erp_enabled: true

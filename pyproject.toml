@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-invoice-intelligence"
+version = "0.1.0"
+description = "AI-powered Accounts Payable Intelligence and Automation Platform (India-first canonical model, deterministic financial verification, simulated ERP)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "MIT"
+dependencies = [
+    "pydantic>=2.7,<3",
+    "pydantic-settings>=2.2,<3",
+    "pyyaml>=6.0,<7",
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30,<1",
+    "python-multipart>=0.0.9,<1",
+    "sqlalchemy>=2.0,<3",
+    "alembic>=1.13,<2",
+    "psycopg[binary]>=3.2,<4",
+    "pypdfium2>=4.30,<5",
+    "pillow>=10.4,<12",
+    "psutil>=6.0,<8",
+]
+
+[project.optional-dependencies]
+docling = [
+    # Optional heavy dependency — install only after memory benchmarking on 8 GB RAM
+    # or run in Kaggle / Google Colab Free notebooks.
+    "docling>=2.0,<3",
+]
+dev = [
+    "pytest>=8.0,<9",
+    "pytest-cov>=5.0,<6",
+    "ruff>=0.6,<1",
+    "httpx>=0.27,<1",
+    "reportlab>=4.2,<5",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "N", "W"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]

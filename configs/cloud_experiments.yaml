@@ -1,0 +1,26 @@
+# Free-tier cloud notebook configuration (Kaggle Notebooks / Google Colab Free).
+# Monthly budget: INR 0. Never assume persistent GPU availability.
+
+experiment_name: invoice_vlm_extraction_baseline
+budget_inr: 0
+allowed_platforms:
+  - kaggle_free_t4_or_p100
+  - colab_free_t4
+
+dataset:
+  dev_manifest: data/synthetic/dev/manifest.json
+  golden_manifest: data/synthetic/golden_eval/manifest.json
+  batch_size: 4
+  checkpoint_every_n_samples: 4
+  checkpoint_output: checkpoints/vlm_predictions.json
+
+candidate_models:
+  - name: rule_baseline
+    provider: local_rule_engine
+    hardware: local_cpu_8gb
+    license: internal-deterministic
+  - name: small_open_vlm_tbd
+    provider: cloud_notebook_vlm
+    hardware: kaggle_or_colab_free_gpu
+    license: verify_before_download
+    notes: Do NOT install 8B+ VLMs locally on VINCENZO.

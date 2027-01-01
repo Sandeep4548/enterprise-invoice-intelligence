@@ -1,0 +1,72 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & local config overrides
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Data, uploads, generated artifacts & indices (never commit confidential invoices)
+data/raw/
+data/uploads/
+data/processed/
+data/synthetic/*
+!data/synthetic/.gitkeep
+data/golden_eval/*
+!data/golden_eval/.gitkeep
+data/indices/
+storage/
+tmp/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.webp
+*.parquet
+*.faiss
+
+# Model weights & experiment artifacts
+models/
+checkpoints/
+mlruns/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Frontend (Milestone 8+)
+frontend/node_modules/
+frontend/dist/
+frontend/.env

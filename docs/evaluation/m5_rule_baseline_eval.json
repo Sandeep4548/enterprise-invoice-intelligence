@@ -1,0 +1,620 @@
+{
+  "dev": {
+    "split": "dev",
+    "adapter": "rule_baseline:1.0.0",
+    "sample_count": 16,
+    "field_accuracy": {
+      "invoice_number": 1.0,
+      "invoice_date": 1.0,
+      "seller.tax_id": 1.0,
+      "buyer.tax_id": 1.0,
+      "currency": 1.0,
+      "po_references": 1.0,
+      "totals.taxable_total": 1.0,
+      "totals.tax_total": 1.0,
+      "totals.grand_total": 1.0,
+      "totals.amount_due": 1.0
+    },
+    "mean_line_item_f1": 1.0,
+    "mean_evidence_coverage": 1.0,
+    "samples": [
+      {
+        "sample_id": "DEV-001",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-002",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-003",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-004",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-005",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-006",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-007",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-008",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-009",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-010",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-011",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-012",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-013",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-014",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-015",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "DEV-016",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      }
+    ]
+  },
+  "golden_eval": {
+    "split": "golden_eval",
+    "adapter": "rule_baseline:1.0.0",
+    "sample_count": 16,
+    "field_accuracy": {
+      "invoice_number": 1.0,
+      "invoice_date": 1.0,
+      "seller.tax_id": 1.0,
+      "buyer.tax_id": 1.0,
+      "currency": 1.0,
+      "po_references": 1.0,
+      "totals.taxable_total": 1.0,
+      "totals.tax_total": 1.0,
+      "totals.grand_total": 1.0,
+      "totals.amount_due": 1.0
+    },
+    "mean_line_item_f1": 1.0,
+    "mean_evidence_coverage": 1.0,
+    "samples": [
+      {
+        "sample_id": "GOL-001",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-002",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-003",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-004",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-005",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-006",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-007",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-008",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-009",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-010",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-011",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-012",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-013",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-014",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-015",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      },
+      {
+        "sample_id": "GOL-016",
+        "field_matches": {
+          "invoice_number": true,
+          "invoice_date": true,
+          "seller.tax_id": true,
+          "buyer.tax_id": true,
+          "currency": true,
+          "po_references": true,
+          "totals.taxable_total": true,
+          "totals.tax_total": true,
+          "totals.grand_total": true,
+          "totals.amount_due": true
+        },
+        "line_item_f1": 1.0,
+        "evidence_coverage": 1.0,
+        "mismatches": {}
+      }
+    ]
+  }
+}
